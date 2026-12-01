@@ -1,0 +1,22 @@
+{
+  "description": "Handheld left-to-right rotational depth jiggle with subtle vertical figure-8 sway (seamless loop).",
+  "x_amplitude": 0.65,
+  "y_amplitude": 0.12,
+  "z_amplitude": 0.10,
+  "x_cycles": 1.0,
+  "y_cycles": 2.0,
+  "z_cycles": 2.0,
+  "x_phase_deg": 0.0,
+  "y_phase_deg": 0.0,
+  "z_phase_deg": -90.0,
+  "z_unipolar": true,
+  "wave": "sine",
+  "roll_amplitude": 0.0,
+  "roll_cycles": 1.0,
+  "roll_phase_deg": 0.0,
+  "zoom_start": 1.06,
+  "zoom_end": 1.06,
+  "dolly_compensate": false,
+  "lookat_mode": "point",
+  "loop": true
+}

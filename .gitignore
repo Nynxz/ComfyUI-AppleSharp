@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.safetensors
+*.pt
+*.pth
+hf_release/
+*.ply
+*.spz
+*.mp4
+*.gif
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "description": "Hitchcock / Vertigo dolly zoom: pushes forward while compensating zoom to hold the subject size steady (seamless loop).",
+  "x_amplitude": 0.0,
+  "y_amplitude": 0.0,
+  "z_amplitude": 1.35,
+  "x_cycles": 1.0,
+  "y_cycles": 1.0,
+  "z_cycles": 1.0,
+  "x_phase_deg": 0.0,
+  "y_phase_deg": 0.0,
+  "z_phase_deg": -90.0,
+  "z_unipolar": true,
+  "wave": "sine",
+  "roll_amplitude": 0.0,
+  "roll_cycles": 1.0,
+  "roll_phase_deg": 0.0,
+  "zoom_start": 1.08,
+  "zoom_end": 1.08,
+  "dolly_compensate": true,
+  "lookat_mode": "point",
+  "loop": true
+}

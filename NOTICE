@@ -1,0 +1,14 @@
+ComfyUI-AppleSharp
+Native ComfyUI implementation of SHARP (Sharp Monocular View Synthesis in Less Than a Second)
+by Apple AI/ML Research (https://github.com/apple-aiml-research/ml-sharp).
+
+The neural network architecture in apple_sharp/model.py, apple_sharp/vit.py, and the metric
+camera / trajectory formulas in apple_sharp/camera.py are ported from Apple's ml-sharp
+reference implementation (Copyright (C) 2025 Apple Inc. All Rights Reserved, Apple Sample
+Code License) to pure PyTorch and ComfyUI's native ops, ModelPatcher, SPLAT, and
+LOAD3D_CAMERA stack.
+
+Model weights (sharp_2572gikvuh.pt, https://ml-site.cdn-apple.com/models/sharp/sharp_2572gikvuh.pt):
+"Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research
+Model License Agreement." (Research Purposes only; see LICENSE_MODEL in
+https://github.com/apple-aiml-research/ml-sharp).

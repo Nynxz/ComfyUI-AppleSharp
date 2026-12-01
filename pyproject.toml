@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-applesharp"
+version = "0.1.0"
+description = "Native ComfyUI implementation of Apple SHARP (ml-sharp): single-image 3D Gaussian Splatting and Polaroid-shake parallax trajectory rendering on ComfyUI's native 3D splat & memory management stack. Zero extra dependencies."
+authors = [{ name = "Nynxz", email = "contact@nynxz.com" }]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.comfy]
+PublisherId = "nynxz"
+DisplayName = "AppleSharp"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 130
