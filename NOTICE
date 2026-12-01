@@ -8,7 +8,8 @@ reference implementation (Copyright (C) 2025 Apple Inc. All Rights Reserved, App
 Code License) to pure PyTorch and ComfyUI's native ops, ModelPatcher, SPLAT, and
 LOAD3D_CAMERA stack.
 
-Model weights (sharp_2572gikvuh.pt, https://ml-site.cdn-apple.com/models/sharp/sharp_2572gikvuh.pt):
+Model weights (sharp_2572gikvuh.pt, https://ml-site.cdn-apple.com/models/sharp/sharp_2572gikvuh.pt,
+converted to stripped fp16 safetensors at https://huggingface.co/nynxz/ml-sharp via scripts/convert.py):
 "Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research
 Model License Agreement." (Research Purposes only; see LICENSE_MODEL in
 https://github.com/apple-aiml-research/ml-sharp).

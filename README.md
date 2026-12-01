@@ -20,10 +20,10 @@ git clone https://github.com/Nynxz/ComfyUI-AppleSharp
 
 Place a SHARP `.safetensors` (recommended) or `.pt` checkpoint in ComfyUI's built-in `models/geometry_estimation/` folder (the same folder used by MoGe and Depth Anything 3; `extra_model_paths.yaml` is honored automatically). No auto-downloading is performed.
 
-| File | Folder | Size | Notes |
+| File | Folder | Size | Download |
 |---|---|---|---|
-| `sharp_fp16.safetensors` | `models/geometry_estimation` | 1.25 GB | Stripped `fp16` safetensors (recommended, made with `scripts/convert.py`) |
-| `sharp_2572gikvuh.pt` | `models/geometry_estimation` | 2.81 GB | Original Apple release (`https://ml-site.cdn-apple.com/models/sharp/sharp_2572gikvuh.pt`) |
+| `sharp_fp16.safetensors` | `models/geometry_estimation` | 1.25 GB | [nynxz/ml-sharp](https://huggingface.co/nynxz/ml-sharp) (recommended, stripped `fp16` via `scripts/convert.py`) |
+| `sharp_2572gikvuh.pt` | `models/geometry_estimation` | 2.81 GB | [Apple CDN](https://ml-site.cdn-apple.com/models/sharp/sharp_2572gikvuh.pt) (original `fp32` release) |
 
 ### Converting Apple's `.pt` to Stripped `.safetensors`
 
